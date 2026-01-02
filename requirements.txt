@@ -1,0 +1,6 @@
+SpeechRecognition
+groq
+gTTS
+pydub
+pygame
+pynput
